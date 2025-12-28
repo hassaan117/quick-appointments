@@ -1,0 +1,250 @@
+body.appointments_page_qc_settings {
+  background: #ffffff;
+}
+.calendar {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.calendar-header {
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.calendar-header th {
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.calendar-header .prev,
+.calendar-header .next {
+  font-size: 24px;
+}
+
+.month-container {
+  border-top: 2px solid #007bff;
+}
+
+.month {
+  /* width: 100%; */
+  width: 320px;
+  max-width: 300px;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Slight and decent shadow */
+}
+
+.month th {
+  background-color: #f4f4f4;
+  padding: 8px;
+  text-align: center;
+}
+
+.day-header {
+  padding: 8px;
+  text-align: center;
+  background-color: #e9ecef;
+}
+
+.day {
+  /* width: 14.28%; */
+  text-align: center;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.day:hover {
+  background-color: #007bff;
+  color: white;
+  /* border-radius: 4px; */
+}
+
+.day.old,
+.day.new {
+  color: #6c757d;
+}
+
+.day.new {
+  background-color: #f4f4f4;
+}
+
+.day.old {
+  background-color: #f9f9f9;
+}
+
+.highlighted-day {
+  background: rgb(255, 163, 57);
+  color: #000;
+}
+.highlighted-repeating-day {
+  background: rgb(255, 57, 57) !important;
+}
+/* -------------------------------------Popup - Diable date---------------------------------------------------- */
+/* Popup styling */
+.disable-date-popup {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  align-items: center;
+  justify-content: center;
+  z-index: 1000; /* Ensure popup is above other content */
+}
+
+.popup-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.popup-content h2 {
+  margin-top: 0;
+}
+
+.popup-content label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.popup-content button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.popup-content button:hover {
+  background-color: #0056b3;
+}
+
+/* -------------------------- */
+/* Highlight selected date range */
+.highlighted {
+  background-color: #007bff; /* Adjust color as needed */
+  color: white;
+  border-radius: 4px;
+}
+
+/* Settings page tabs toggle---------------------------------- */
+.nav-tabs {
+  float: left;
+  width: 100%;
+  margin: 0;
+  list-style-type: none;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-tabs > li {
+  float: left;
+  margin-bottom: -1px;
+}
+
+.nav-tabs > li > a {
+  margin-right: 2px;
+  line-height: 1.5;
+  padding: 10px;
+  border: 1px solid transparent;
+  border-radius: 4px 4px 0 0;
+  float: left;
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+}
+
+.nav-tabs > li > a:hover {
+  border-color: #eee #eee #ddd;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  cursor: default;
+  background-color: #f3f3f3;
+  border-color: transparent;
+  color: #2271b1;
+  font-weight: 600;
+}
+
+.tab-content > .tab-pane {
+  float: left;
+  width: 100%;
+  display: none;
+}
+
+.tab-content > .tab-pane.active {
+  display: block;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: 0 5px 4px -2px rgba(0, 0, 0, 0.15);
+}
+
+/* ------------------------------------------Authenticate page------------------------------------- */
+.qc_auth_form_main {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+.qc_auth_form_main label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+.qc_auth_form_main input[type="text"] {
+  width: 100%;
+  /* padding: 10px; */
+  font-size: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.qc_auth_form_main input[type="submit"] {
+  background: #2271b1;
+  border-color: #2271b1;
+  color: #fff;
+  text-decoration: none;
+  text-shadow: none;
+
+  font-size: 13px;
+  line-height: 2.15384615;
+  min-height: 30px;
+  margin: 0;
+  padding: 0 10px;
+  cursor: pointer;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 3px;
+}
+.qc_auth_form_main input[type="submit"]:hover {
+  background-color: #005a87;
+}
+
+div.qc_auth_redirect_url_main {
+  font-size: 16px;
+}
+
+div.qc_auth_redirect_url_main p {
+  margin-bottom: 10px;
+
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+/* -------------------------------------disable days---------------------------------------- */
+.day-toggle-list {
+  margin-bottom: 10px;
+}

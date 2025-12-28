@@ -1,0 +1,1176 @@
+form#qc-booking-form {
+  font-family: "Inter", sans-serif;
+}
+
+/* Left Container--------------------------------- */
+.qc-col-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+
+  border: 1px solid #edf2f7;
+  /* border-right: none; */
+  /* border-bottom: none; */
+
+  padding: 48px 24px;
+}
+
+.qc-col-left .qc-interval-main {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.qc-col-left .image-clock {
+  display: flex;
+}
+
+.qc-col-left div#qc-interval-options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.qc-left-description {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+}
+.qc-left-description p,
+.qc-left-description h4,
+.qc-left-description img {
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.qc-col-left .qc-left-google-meet {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.qc-col-left .qc-region-main {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+.qc-col-left p.qc-left-name {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 23px;
+}
+.qc-col-left h4.qc-left-title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 27px;
+}
+.qc-col-left p.qc-left-textdesc {
+  color: #718096;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 23px;
+}
+button.qc-interval-option {
+  background: #edf2f7;
+  color: #2d3748;
+
+  padding: 4px 8px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 23px;
+
+  border: none !important;
+}
+.qc-left-google-meet span {
+  color: #1a202c;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 23px;
+}
+
+/* Calender---------------------------------------------------- */
+
+.qc-calender-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* border: 1px solid #edf2f7; */
+  border-top: 1px solid #edf2f7;
+  border-bottom: 1px solid #edf2f7;
+
+  padding: 24px 24px 30px 24px;
+}
+
+/* for border adjestments */
+
+/* new Flatpicker calender style */
+.flatpickr-current-month {
+  width: auto;
+  left: 0;
+}
+
+.flatpickr-months .flatpickr-prev-month.flatpickr-prev-month {
+  right: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  left: auto !important;
+
+  transition: background-color 0.5s ease;
+}
+.flatpickr-months .flatpickr-prev-month.flatpickr-prev-month:hover {
+  background-color: #edf2f7;
+}
+
+span.flatpickr-next-month {
+  color: blue !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  right: 18px !important;
+
+  transition: background-color 0.5s ease-in-out;
+}
+span.flatpickr-next-month:hover {
+  background-color: #edf2f7;
+}
+
+/* For the previous month arrow */
+span.flatpickr-prev-month svg path {
+  fill: #000000 !important;
+}
+span.flatpickr-prev-month svg path:hover {
+  fill: #000000 !important;
+}
+span.flatpickr-next-month svg path {
+  fill: #000000 !important;
+}
+span.flatpickr-next-month svg path:hover {
+  fill: #000000 !important;
+}
+/* Default size for larger screens */
+.flatpickr-day {
+  width: 55px !important;
+  height: 55px !important;
+  line-height: 55px !important; /* Ensures text is vertically centered */
+  font-size: 16px; /* Adjust the font size for larger screens */
+}
+
+/* Ensure the calendar doesn't overflow its container */
+.flatpickr-calendar {
+  max-width: 100% !important;
+  width: auto !important;
+
+  border: none;
+  box-shadow: none;
+}
+
+/* -------------------------------------------------- */
+.flatpickr-calendar .flatpickr-days {
+  /* width: 280px; */
+  width: 400px !important;
+}
+
+.flatpickr-calendar .flatpickr-day {
+  max-width: 55px !important;
+  height: 55px !important;
+  line-height: 55px !important;
+}
+.flatpickr-calendar .dayContainer {
+  width: 400px !important;
+  /* min-width: 280px; */
+  max-width: 400px !important;
+
+  justify-content: flex-start !important;
+  gap: 2px !important;
+}
+/* ------------------------ */
+select.flatpickr-monthDropdown-months {
+  /* width: 40% !important; */
+
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  line-height: 26px !important;
+
+  color: #1a202c !important;
+
+  box-shadow: none !important;
+}
+.flatpickr-current-month input.cur-year {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 26px !important;
+  color: #1a202c !important;
+  box-shadow: none !important;
+}
+.flatpickr-months .flatpickr-prev-month svg,
+.flatpickr-months .flatpickr-next-month svg {
+  width: 13px !important;
+  height: 13px !important;
+}
+span.flatpickr-weekday {
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  line-height: 16px !important;
+  color: #4a5568 !important;
+}
+
+span.flatpickr-day {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  line-height: 23px !important;
+  color: #1a202c !important;
+
+  margin-bottom: 1px;
+}
+span.flatpickr-day.flatpickr-disabled {
+  color: #718096 !important;
+}
+span.flatpickr-day.nextMonthDay {
+  color: #718096 !important;
+  /* display: none !important; */
+}
+span.flatpickr-day.today {
+  background: #edf2f7 !important;
+  /* border-radius: 12px !important; */
+  border-radius: 9px !important;
+
+  border: none !important;
+}
+span.flatpickr-day.selected {
+  background: #1870f3 !important;
+  color: #ffffff !important;
+  border-radius: 9px !important;
+
+  border: none !important;
+  position: relative; /* Required for positioning the pseudo-element */
+}
+
+span.flatpickr-day.selected::after {
+  content: ""; /* Empty content for the dot */
+  position: absolute;
+  bottom: 11px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 2px;
+  background: #ffffff;
+  border-radius: 50%;
+}
+/* Apply styles to all .flatpickr-day spans except those with .flatpickr-disabled or .nextMonthDay class */
+.flatpickr-day:not(.flatpickr-disabled):not(.nextMonthDay):not(.selected) {
+  background: #edf2f7 !important;
+  border-radius: 12px !important;
+  transition: background-color 0.5s ease, border-color 0.5s ease; /* Use specific properties */
+}
+span.nextMonthDay:hover {
+  border-radius: 12px !important;
+}
+
+.hide-calender-last-row {
+  max-height: calc((55px * 5) + 90px) !important;
+  overflow: hidden !important;
+}
+
+.flatpickr-calendar .flatpickr-days {
+  margin-bottom: 0 !important;
+}
+
+.flatpickr-day {
+  height: 55px !important;
+  line-height: 55px !important;
+}
+/* [*$Test - Limit no of rows to 5] */
+.flatpickr-day.nextMonthDay {
+  display: none; /* Hide next month's days */
+}
+
+/* ------------------------- */
+/* Hide the default arrow for the select box */
+.flatpickr-monthDropdown-months {
+  -webkit-appearance: none !important; /* Remove default styling in WebKit browsers (Chrome, Safari) */
+  -moz-appearance: none !important; /* Remove default styling in Firefox */
+  appearance: none !important; /* Remove default styling in other browsers */
+  background: none !important; /* Remove background to prevent any default arrow */
+  padding-right: 0 !important; /* Remove right padding to ensure no space is left */
+}
+.flatpickr-month {
+  margin-bottom: 12px;
+}
+/* Optionally, add some custom styling to ensure no arrow is visible */
+.flatpickr-monthDropdown-months::-ms-expand {
+  display: none !important; /* Hide the dropdown arrow in Internet Explorer and Edge */
+}
+
+/* User information Form---------------------------------------------------------------- */
+
+.qc-user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* Space between elements */
+  /* Optional: Set a maximum width for better layout control */
+  /* max-width: 500px; */
+  margin: 0 auto; /* Center the form horizontally if needed */
+}
+/* .qc-user-details div {
+  margin-bottom: 12px;
+} */
+.qc-user-details label {
+  font-weight: bold; /* Optional: Make labels bold */
+  margin-bottom: 0.5rem; /* Space between label and input field */
+}
+
+.qc-user-details input[type="text"],
+.qc-user-details input[type="email"] {
+  width: 100%; /* Make input fields and textarea span full width of their container */
+  border-radius: 40px;
+  padding: 8px;
+  height: 36px;
+  background: #edf2f7;
+  border: none;
+
+  margin-top: 10px;
+
+  /* Include padding and border in the element's total width and height */
+  box-sizing: border-box;
+}
+
+.qc-user-details textarea {
+  width: 100%;
+  border-radius: 12px;
+  padding: 8px;
+  background: #edf2f7;
+  border: none;
+  box-sizing: border-box;
+
+  margin-top: 10px;
+
+  height: 96px;
+  resize: vertical; /* Allow vertical resizing of textarea */
+  min-height: 100px; /* Set a minimum height for textarea */
+}
+
+/* Time-slots/ Right column------------------------------------------------------------------------ */
+.qc-col-right {
+  border: 1px solid #edf2f7;
+  /* border-left: none; */
+  /* border-bottom: none; */
+
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between;
+  align-items: start; */
+  gap: 12px;
+
+  padding: 24px;
+}
+.qc-col-right .qc-selected-date-main {
+  padding: 7px 0;
+}
+.qc-time-slots-main div#qc-time-slot-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.qc-time-slots-main div#qc-time-slot-options button {
+  background: none;
+  /* outline: none; */
+  border: 1px solid #edf2f7;
+  padding: 4px, 8px, 4px, 8px;
+  padding: 4px 8px 4px 8px;
+  height: 31px;
+  border-radius: 8px;
+  color: #718096 !important;
+
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 23px !important;
+
+  box-shadow: none !important;
+
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.qc-time-slots-main div#qc-time-slot-options button:hover {
+  background-color: #edf2f7 !important;
+  color: #000000 !important;
+}
+.qc-time-slots-main
+  div#qc-time-slot-options
+  .qc-time-slot-option[disabled]:hover {
+  background-color: #ccc !important;
+  color: #666 !important;
+  cursor: not-allowed !important;
+  border: 1px solid #999 !important;
+  opacity: 0.6 !important;
+}
+/* -------------------------------- */
+/* SCROLLBAR--------------------------------------- */
+/* Background of regions dropdown scrollbar scrollbar */
+#qc-region-options::-webkit-scrollbar-thumb {
+  background-color: transparent !important;
+}
+/* Container with custom scrollbar */
+.qc-time-slots-main {
+  max-height: 340px; /* Adjust this height as needed */
+  overflow-y: auto;
+}
+
+/* Custom scrollbar for WebKit browsers (Chrome, Safari) */
+.qc-time-slots-main::-webkit-scrollbar {
+  width: 2px !important; /* Thinner scrollbar width */
+}
+
+/* scrollbar color */
+.qc-time-slots-main::-webkit-scrollbar-thumb {
+  /* Color of the scrollbar thumb */
+  /* background-color: #1870f3;  */
+  background-color: transparent;
+
+  border-radius: 3px; /* Rounded corners for the scrollbar thumb */
+}
+
+.qc-time-slots-main::-webkit-scrollbar-track {
+  background: transparent; /* Hide the scrollbar track */
+}
+
+/* Hide scroll arrows */
+.qc-time-slots-main::-webkit-scrollbar-button {
+  display: none !important; /* Hides the scroll arrows */
+}
+
+/* Custom scrollbar for Firefox */
+/* .qc-time-slots-main {
+  scrollbar-width: thin;
+  scrollbar-color: #0073aa transparent;
+} */
+
+/* For IE and Edge (Legacy) */
+.qc-time-slots-main {
+  -ms-overflow-style: none; /* Hides the scrollbar in IE and Edge */
+}
+/* [*text] */
+/* Multistep Functionality hide-------------------------------------------- */
+@media (min-width: 768px) {
+  .qc-col-right-step2 {
+    display: none; /* Hide by default */
+  }
+}
+
+.qc-submit-button {
+  display: none; /* Hide by default */
+}
+
+/* form {
+  display: flex;
+} */
+
+/* Layout setup------------------------------------------- */
+
+form#qc-booking-form .qc-form-wrap {
+  display: flex;
+  /* align-items: start; */
+  justify-content: space-between;
+
+  width: 100%;
+  flex: 1;
+
+  /* border-bottom: 1px solid #edf2f7; */
+}
+
+form#qc-booking-form div.qc-left-schedule-a-call {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  form#qc-booking-form .qc-form-wrap {
+    align-items: stretch;
+  }
+
+  .qc-col-left,
+  .qc-col-right {
+    width: 100%;
+  }
+  .qc-col-middle {
+    width: 100%;
+  }
+
+  .flex-basis-1 {
+    flex: 1;
+  }
+
+  .flex-basis-618 {
+    flex: 618;
+  }
+  .flex-basis-538 {
+    flex: 538;
+  }
+
+  .flex-basis-point-12 {
+    flex: 1.2;
+  }
+
+  .qc-col-right-step2 {
+    padding: 0 24px;
+
+    /* border: 1px solid #edf2f7; */
+    border-bottom: 1px solid #ffffff;
+    /* border-left: none; */
+  }
+
+  .displayContainerNone {
+    display: none;
+  }
+}
+.displayContainerFlex {
+  display: flex !important;
+  width: 100%;
+}
+/* Submit and Back button form-------------------------------------------- */
+.qc-submit-button,
+.qc-submit-buttons-mobile1 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.qc-submit-buttons-mobile1 {
+  display: none;
+}
+#qc-back-button,
+#qc-back-button-mobile1,
+#qc-back-button-mobile2 {
+  padding: 6px 16px;
+  font-weight: 600 !important;
+  font-size: 14px;
+  line-height: 23px;
+  background: #ffffff;
+  box-shadow: none;
+  color: #1a202c;
+
+  border: none !important;
+}
+#qc-submit,
+#qc-submit-mobile1 {
+  background: #1870f3;
+  color: #ffffff;
+  padding: 6px 16px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 23px;
+  border-radius: 30px;
+
+  border: none !important;
+}
+
+/* -----------------------Select box adjustment -------------------------------------- */
+
+/* ------------------------------------------Buttons, steps , hove, active, selected etc------------ */
+button.qc-interval-option.selected {
+  background: #1870f3 !important;
+  color: #ffffff !important;
+}
+button.qc-interval-option:hover {
+  background: #edf2f7;
+  color: #2d3748;
+}
+
+.flatpickr-day:not(.flatpickr-disabled):not(.nextMonthDay):not(
+    .selected
+  ):hover {
+  background-color: #ffffff !important;
+  border: 1px solid #1870f3 !important;
+}
+
+/* -------------------select options region------------------------- */
+
+/* ----------------------test Step tansition ------------------------------------ */
+@media (min-width: 768px) {
+  .qc-col-left,
+  .qc-col-right-step2 {
+    transition: flex-basis 0.5s ease, opacity 0.5s ease; /* Smooth transition for resizing */
+  }
+
+  .qc-col-middle,
+  .qc-col-right {
+    transition: opacity 0.5s ease; /* Smooth transition for hiding */
+  }
+
+  .displayContainerFlex {
+    opacity: 0 !important;
+    transition: opacity 0.9s ease-in-out; /* Smooth transition for showing */
+  }
+
+  .flex-basis-618,
+  .flex-basis-538 {
+    flex-basis: 618px;
+    flex-basis: 538px;
+    opacity: 1; /* Ensure opacity is set to fully visible when adding */
+  }
+}
+/* -----------------Responsive---------------------------------------- */
+/* Adjust size for screens 1024px and below */
+/* changed from 1024 to 1036 */
+@media (max-width: 1036px) {
+  .flatpickr-day {
+    width: 37px !important;
+    height: 37px !important;
+    line-height: 37px !important;
+    font-size: 14px; /* Adjust the font size for smaller screens */
+  }
+
+  .flatpickr-calendar .flatpickr-day {
+    max-width: 37px !important;
+    height: 37px !important;
+    line-height: 37px !important;
+  }
+
+  .hide-calender-last-row {
+    max-height: calc((37px * 5) + 90px) !important;
+    overflow: hidden !important;
+  }
+
+  .flatpickr-calendar .flatpickr-days {
+    margin-bottom: 0 !important;
+  }
+
+  .flatpickr-day {
+    height: 37px !important;
+    line-height: 37px !important;
+  }
+
+  .flatpickr-calendar .flatpickr-days {
+    /* width: 280px; */
+    width: 272px !important;
+  }
+
+  span.flatpickr-day.selected::after {
+    bottom: 7px;
+  }
+
+  /* --------------------- */
+  .qc-col-left {
+    padding: 10px;
+  }
+  .qc-calender-main.qc-col-middle {
+    padding: 24px 10px 30px 10px;
+  }
+  .qc-col-right {
+    padding: 10px;
+  }
+  .qc-col-right.flex-basis-1 {
+    flex: 0.7 !important;
+  }
+
+  /* ---------------------------- */
+  .flatpickr-day:not(.flatpickr-disabled):not(.nextMonthDay):not(.selected) {
+    border-radius: 9px !important;
+  }
+  span.flatpickr-day.today {
+    border-radius: 9px !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1036px) {
+  .qc-col-right.flex-basis-1 {
+    flex: 0.7 !important;
+  }
+}
+/* ------------------Custom region dropdown test----------------------------------------- */
+.qc-region-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.qc-region-display {
+  cursor: pointer;
+  position: relative;
+  font-size: 16px;
+}
+
+.qc-region-options {
+  display: none;
+  position: absolute !important;
+  /* width: 100%; */
+  max-height: 270px !important;
+  overflow-y: auto;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  z-index: 1000;
+}
+div#qc-region-options {
+  width: 350px;
+  /* position: absolute; */
+  padding: 12px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.qc-region-option {
+  padding: 6px;
+  cursor: pointer;
+
+  font-size: 14px;
+  color: #718096;
+}
+
+.qc-region-option:hover {
+  background-color: #edf2f7;
+}
+
+/* region dropdown */
+
+/* Custom scrollbar styling */
+.qc-region-options::-webkit-scrollbar {
+  width: 2px; /* Set the width of the scrollbar */
+}
+
+.qc-region-options::-webkit-scrollbar-track {
+  background: transparent; /* Background of the scrollbar track */
+}
+
+.qc-region-options::-webkit-scrollbar-thumb {
+  background-color: #1870f3; /* Scrollbar color */
+  border-radius: 10px; /* Round the corners */
+}
+
+/* disabled slots--------------- */
+.qc-time-slot-option:disabled {
+  background-color: #ccc !important;
+  color: #666 !important;
+  cursor: not-allowed !important;
+  border: 1px solid #999 !important;
+  opacity: 0.6 !important;
+}
+/* ---------------------------new---------------------------------------- */
+.flatpickr-current-month .numInputWrapper {
+  display: inline-block !important;
+}
+
+/* region trim gmt etc */
+div#qc-region-display span#region-dropdown-selected-extra {
+  display: none;
+}
+div#qc-region-display {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #1a202c !important;
+}
+#qc-back-button-mobile2 {
+  display: none;
+}
+/* ----------live site issues---------------------- */
+.flatpickr-current-month {
+  display: flex !important;
+}
+
+/* Popups  */
+.qc-popup {
+  display: none;
+  position: fixed;
+  z-index: 999999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.qc-popup-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row-reverse;
+  /* width: 300px; */
+  width: 350px;
+
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+
+  gap: 10px;
+}
+.qc-popup-close {
+  color: #aaa;
+  /* float: right; */
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.qc-popup-close:hover,
+.qc-popup-close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+p#qc-popup-message {
+  margin-bottom: 0 !important;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+  .qc-col-left.flex-basis-1 {
+    flex: 1.1 !important;
+  }
+}
+/* -------------------------------mobile view responsive------------------------------ */
+@media (max-width: 767px) {
+  .qc-col-left-display-only-mobile {
+    display: flex !important;
+  }
+  .qc-col-left {
+    flex-basis: 0 !important;
+  }
+  .qc-col-right-step2-mobile {
+    padding: 0 10px;
+  }
+  .qc-popup-content {
+    width: 300px;
+  }
+  form#qc-booking-form .qc-form-wrap {
+    flex-direction: column !important;
+  }
+  form#qc-booking-form div.qc-left-schedule-a-call {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    /* display: block !important; */
+  }
+  button.qc-left-schedule-a-call-btn {
+    width: 100%;
+    background: #1870f3 !important;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: #f0f0f0 !important;
+    border: none !important;
+    padding: 12px 24px;
+  }
+  button.qc-left-schedule-a-call-btn:hover {
+    background: #1870f3 !important;
+    color: #f0f0f0 !important;
+    border: none !important;
+  }
+
+  .qc-time-slots-main div#qc-time-slot-options {
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .qc-time-slots-main div#qc-time-slot-options button {
+    width: 48%;
+  }
+  /* ----------------------- */
+  .qc-calender-main {
+    border-top: none !important;
+    border-bottom: none !important;
+  }
+  /* ------------display hide containers and elements------------------ */
+  .qc-submit-buttons-mobile1 {
+    display: flex;
+  }
+
+  #qc-back-button-mobile2 {
+    display: block;
+  }
+  #qc-back-button {
+    display: none;
+  }
+  /* --------------calender mobile responsive1-------- */
+
+  .flatpickr-calendar .flatpickr-day {
+    width: 55px !important;
+    height: 55px !important;
+    line-height: 55px !important;
+    font-size: 14px; /* Adjust the font size for smaller screens */
+
+    max-width: 55px !important;
+  }
+
+  .flatpickr-calendar .flatpickr-days {
+    /* width: 280px; */
+    width: 400px !important;
+
+    margin-bottom: 0 !important;
+  }
+
+  /* --------------------- */
+  .qc-col-left-mobile {
+    border: none;
+  }
+  .qc-col-right-mobile {
+    border: none;
+  }
+  .qc-calender-main-mobile {
+    border: none;
+    border-bottom: none;
+  }
+
+  .qc-time-slots-main {
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  button#qc-confirm-mobile1 {
+    border-radius: 30px;
+    background: #1870f3;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 6px, 16px, 6px, 16px;
+    color: #ffffff !important;
+    border: none !important;
+  }
+  .qc-calender-main.qc-col-middle {
+    padding: 24px 10px 5px 10px;
+  }
+}
+
+@media (max-width: 510px) {
+  .flatpickr-calendar .flatpickr-day {
+    width: 37px !important;
+    height: 37px !important;
+    line-height: 37px !important;
+    font-size: 14px; /* Adjust the font size for smaller screens */
+
+    max-width: 37px !important;
+  }
+
+  .hide-calender-last-row {
+    max-height: calc((37px * 5) + 90px) !important;
+    overflow: hidden !important;
+  }
+
+  .flatpickr-calendar .flatpickr-days {
+    width: 272px !important;
+    margin-bottom: 0 !important;
+  }
+  /* ------------------region dropdown------------- */
+  div#qc-region-options {
+    /* width: 240px; */
+    width: 260px;
+
+    padding: 7px;
+  }
+}
+@media (max-width: 353px) {
+  .qc-time-slots-main div#qc-time-slot-options button {
+    width: 47%;
+  }
+}
+/* @media (max-width: 380px) { */
+@media (max-width: 335px) {
+  /* .qc-time-slots-main div#qc-time-slot-options button {
+    width: 47%;
+  } */
+
+  /* calender in test below, above is okay */
+  .flatpickr-calendar .flatpickr-day {
+    font-size: 14px;
+  }
+  .flatpickr-calendar .flatpickr-days {
+    width: 250px !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* ----------------- */
+  .flatpickr-calendar .flatpickr-day {
+    width: 34px !important;
+    height: 34px !important;
+    max-width: 34px !important;
+    line-height: 34px !important;
+  }
+}
+
+/* -----------------------------------new----------------------------------------------- */
+span.flatpickr-day.today.flatpickr-disabled {
+  background: #ffffff !important;
+}
+.qc-time-slot-option.selected {
+  background: #edf2f7 !important;
+}
+/* -------------------transitions 2-------------------------------- */
+@media (min-width: 768px) {
+  /* .qc-opacity-0 {
+    opacity: 0;
+  } */
+
+  /* Slide out from left to right with fade-out for .qc-col-middle */
+  @keyframes slideOutLeftToRight {
+    0% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+  }
+
+  /* Slide in from right to left with fade-in for .qc-col-right-step2 */
+  @keyframes slideInRightToLeft {
+    0% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  /* Set initial state for .qc-col-middle */
+  .qc-col-middle {
+    position: relative; /* To allow the element to move while keeping its position */
+    transition: transform 0.5s ease, opacity 0.5s ease;
+  }
+
+  /* Set initial state for .qc-col-right-step2 */
+  .qc-col-right-step2 {
+    position: relative;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+  }
+
+  /* Class to slide out and fade out .qc-col-middle */
+  .qc-col-middle-slide-out {
+    animation: slideOutLeftToRight 0.5s forwards;
+  }
+
+  .qc-col-middle-slide-in {
+    animation: slideInRightToLeft 0.5s forwards;
+  }
+
+  /* Class to slide in and fade in .qc-col-right-step2 */
+  .qc-col-right-step2-slide-in {
+    animation: slideInRightToLeft 0.5s forwards;
+  }
+
+  .qc-col-right-step2-slide-out {
+    animation: slideOutLeftToRight 0.5s forwards;
+  }
+}
+.qc-col-right-step2-mobile {
+  display: none;
+}
+.qc-col-left.qc-col-left-mobile.flex-basis-1.slide-up {
+  z-index: 999999;
+}
+/* ------------------------- mobile containers,for mobile animations------------------------------------------ */
+@media (max-width: 767px) {
+  .qc-col-middle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .qc-col-middle-mobile,
+  .qc-col-right-mobile {
+    display: none;
+  }
+
+  /* Keep the original slide-up */
+  @keyframes slide-up {
+    0% {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .slide-up {
+    animation: slide-up 1s ease forwards;
+  }
+
+  /* New slide-down animation */
+  @keyframes slide-down {
+    0% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+  }
+  .slide-down {
+    animation: slide-down 1s ease forwards;
+  }
+
+  /* Optional fade-in effect for left column */
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  .fade-in {
+    animation: fade-in 0.5s ease forwards;
+  }
+
+  @keyframes slide-down-col-right-step2 {
+    0% {
+      transform: translateY(-100%);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 0;
+    }
+  }
+  .slide-down-col-right-step2 {
+    animation: slide-down-col-right-step2 1s ease forwards;
+  }
+}
+
+/* ------------------------------new (Alerts) ---------------------------------------------------------------- */
+div#qc-alerts-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+}
+@media (max-width: 767px) {
+  div#qc-alerts-container {
+    margin-top: 18px;
+  }
+}
+#qc-alerts-main {
+  display: none;
+}
+#qc-alerts-main {
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 8px;
+  background: #edf2f7;
+  border-radius: 64px;
+}
+
+span#qc-alerts-message {
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #1a202c;
+}
